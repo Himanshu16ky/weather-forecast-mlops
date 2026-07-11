@@ -1,0 +1,15 @@
+{
+  "id": "himanshukumar99/weather-gru-training",
+  "title": "Weather GRU Training",
+  "code_file": "weather_gru_training_v2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "himanshukumar99/weather-pipeline-secrets"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

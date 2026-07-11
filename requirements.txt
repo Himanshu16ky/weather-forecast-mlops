@@ -1,0 +1,9 @@
+# Weather Forecast MLOps — Root Requirements
+#
+# Component-specific dependencies are in their respective directories:
+#   - dashboard/requirements.txt    (Streamlit dashboard)
+#   - airflow/docker-compose.yml    (Airflow + providers, installed via _PIP_ADDITIONAL_REQUIREMENTS)
+#
+# This file lists shared / development dependencies.
+
+python-dotenv>=1.0.0

@@ -1,0 +1,39 @@
+# ── Secrets & Credentials ───────────────────
+.env
+**/.env
+.streamlit/secrets.toml
+**/secrets.toml
+kaggle/.kaggle/
+kaggle/credentials.json
+
+# ── Python ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+
+# ── Airflow runtime ────────────────────────
+airflow/logs/
+
+# ── IDE & OS ────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Archives & binaries ────────────────────
+*.zip
+
+# ── Nested git/config (dashboard was its own repo) ──
+dashboard/.git/
+dashboard/.agents/
+.agents/
